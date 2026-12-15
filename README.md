@@ -8,12 +8,12 @@
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00F0FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/abhishek-kumar-singh-a12590231)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-00F0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/Abhishekkrsingh2023)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-00F0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/Dev-Abhishek-Singh)
 [![Gmail](https://img.shields.io/badge/Gmail-Email-00F0FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:abhikrsingh.dev@gmail.com)
 
 </div>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=abhishekkrsingh2023&label=Profile%20views&color=0e75b6&style=flat" alt="abhishekkrsingh2023" /> 
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=Dev-Abhishek-Singh&label=Profile%20views&color=0e75b6&style=flat" alt="Dev-Abhishek-Singh" /> 
 </p>
 
 <br/>
@@ -23,7 +23,7 @@
 ```yaml
 
 name: Abhishek Kumar Singh
-role: Full-Stack Engineer | AI Engineering
+role: Full-Stack Engineer | DevOps Enthusiast
 location: Kolkata, India
 
 currently_building:
@@ -32,11 +32,10 @@ currently_building:
   - Dockerized developer infrastructure
 
 engineering_interests:
-  - Backend Architecture
   - DevOps
   - Agentic AI
-  - GenAI Applications
-  
+  - Backend Architecture
+
 open_to:
   Collaborating on ambitious Python, Node.js, AI &
   DevOps projects.
@@ -64,7 +63,7 @@ open_to:
 <!-- Contribution Graph -->
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhishekkrsingh2023&theme=radical"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dev-Abhishek-Singh&theme=radical"
     alt="Abhishek's GitHub Contribution Graph"
     width="100%"
   />
@@ -74,16 +73,16 @@ open_to:
 
 <!-- GitHub Stats + Top Languages -->
 <p align="center">
-  <a href="https://github.com/Abhishekkrsingh2023">
+  <a href="https://github.com/Dev-Abhishek-Singh">
     <img
-      src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Abhishekkrsingh2023&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+      src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Dev-Abhishek-Singh&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
       alt="Abhishek's GitHub Stats"
       width="59%"
     />
   </a>
-  <a href="https://github.com/Abhishekkrsingh2023">
+  <a href="https://github.com/Dev-Abhishek-Singh">
     <img
-      src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Abhishekkrsingh2023&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+      src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Dev-Abhishek-Singh&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
       alt="Abhishek's Top Languages"
       width="38%"
     />
@@ -95,9 +94,9 @@ open_to:
 ## 🐍`> Contribution Snake`
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishekkrsingh2023/Abhishekkrsingh2023/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishekkrsingh2023/Abhishekkrsingh2023/output/github-snake-light.svg">
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Abhishekkrsingh2023/Abhishekkrsingh2023/output/github-snake-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Abhishek-Singh/Dev-Abhishek-Singh/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dev-Abhishek-Singh/Dev-Abhishek-Singh/output/github-snake-light.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Dev-Abhishek-Singh/Dev-Abhishek-Singh/output/github-snake-light.svg">
   </picture>
 </div>
 
@@ -107,8 +106,8 @@ open_to:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-kumar-singh-a12590231)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishekkrsingh2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekkrsingh01)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dev-Abhishek-Singh)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhikrsingh.dev@gmail.com)
 
 <br/>
