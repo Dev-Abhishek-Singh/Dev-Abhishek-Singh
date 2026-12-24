@@ -46,14 +46,14 @@ open_to:
 
 <div align="center">
 
-| Category | Technologies & Tools |
-| :---: | :---: |
-| **Languages & Runtimes** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,java&theme=dark" alt="Languages" /></a> |
-| **Backend Engineering** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,express,bun&theme=dark" alt="Backend" /></a><br/><img width="40" src="https://avatars.githubusercontent.com/u/110818415?s=200&v=4" alt="Pydantic" />&nbsp;&nbsp;&nbsp;&nbsp;<img width="40" src="https://dashboard.snapcraft.io/site_media/appmedia/2024/09/uv.svg.png" alt="uv" /> |
-| **Databases & ORM** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Databases" /></a><br/><img src="https://img.shields.io/badge/SQLAlchemy-141414?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />&nbsp;<img src="https://img.shields.io/badge/Alembic-141414?style=flat-square&logo=alembic&logoColor=white" alt="Alembic" /> |
-| **Frontend** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark" alt="Frontend" /></a> |
-| **DevOps & System** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,nginx,linux&theme=dark" alt="DevOps" /></a> |
-| **AI & Agentic Tools** | <img src="https://img.shields.io/badge/Google%20Gemini-141414?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />&nbsp;<img src="https://img.shields.io/badge/LangChain-141414?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />&nbsp;<img src="https://img.shields.io/badge/LangGraph-141414?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> |
+| Category | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Technologies & Tools |
+| :---: | :---: | :---: |
+| **Languages & Runtimes** | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,java&theme=dark" alt="Languages" /></a> |
+| **Backend Engineering** | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,express,bun&theme=dark" alt="Backend" /></a><br/><img width="40" src="https://avatars.githubusercontent.com/u/110818415?s=200&v=4" alt="Pydantic" />&nbsp;&nbsp;&nbsp;&nbsp;<img width="40" src="https://dashboard.snapcraft.io/site_media/appmedia/2024/09/uv.svg.png" alt="uv" /> |
+| **Databases & ORM** | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Databases" /></a><br/><img src="https://img.shields.io/badge/SQLAlchemy-141414?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />&nbsp;<img src="https://img.shields.io/badge/Alembic-141414?style=flat-square&logo=alembic&logoColor=white" alt="Alembic" /> |
+| **Frontend** | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark" alt="Frontend" /></a> |
+| **DevOps & System** | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,nginx,linux&theme=dark" alt="DevOps" /></a> |
+| **AI & Agentic Tools** | | <img src="https://img.shields.io/badge/Google%20Gemini-141414?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />&nbsp;<img src="https://img.shields.io/badge/LangChain-141414?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />&nbsp;<img src="https://img.shields.io/badge/LangGraph-141414?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> |
 
 </div>
 
@@ -75,16 +75,16 @@ open_to:
 <p align="center">
   <a href="https://github.com/Dev-Abhishek-Singh">
     <img
-      src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Dev-Abhishek-Singh&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+      src="https://github-readme-stats.vercel.app/api?username=Dev-Abhishek-Singh&show_icons=true&locale=en"
       alt="Abhishek's GitHub Stats"
-      width="59%"
+      width="55%"
     />
   </a>
   <a href="https://github.com/Dev-Abhishek-Singh">
     <img
-      src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Dev-Abhishek-Singh&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+      src="https://github-readme-stats.vercel.app/api/top-langs?username=Dev-Abhishek-Singh&show_icons=true&locale=en&layout=compact"
       alt="Abhishek's Top Languages"
-      width="38%"
+      width="42%"
     />
   </a>
 </p>
